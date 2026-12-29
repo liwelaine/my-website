@@ -1,0 +1,11 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/about.html", "destination": "/#about", "permanent": true },
+    { "source": "/work.html", "destination": "/#work", "permanent": true },
+    { "source": "/case-helperai.html", "destination": "/helperai/", "permanent": true },
+    { "source": "/case-gartner.html", "destination": "/gartner/", "permanent": true },
+    { "source": "/case-webinar.html", "destination": "/webinar/", "permanent": true },
+    { "source": "/case-content-strategy.html", "destination": "/content/", "permanent": true }
+  ]
+}
