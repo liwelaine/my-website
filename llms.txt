@@ -1,0 +1,20 @@
+# Elaine (I-Wen) Lee — Product Marketing Portfolio
+
+> Elaine (I-Wen) Lee is a product marketing manager in New York with 9+ years of experience in go-to-market for B2B SaaS, AI agents and hardware. She was the founding product marketer at Chainsight (YC S22), where she launched HelperAI, an AI agent development platform, and previously led B2B product marketing, demand generation and content at ASUS. She holds an M.S. in Information Systems from NYU.
+
+Focus areas: founding product marketing, technical product marketing, go-to-market strategy, AI agents, B2B SaaS, hardware product marketing, product launches, demand generation, content strategy, partner marketing.
+
+## Case studies
+
+- [HelperAI — founding product marketing for an AI agent platform](https://leeiwen.org/helperai/): As founding product marketer at Chainsight (YC S22), Elaine Lee led technical product marketing and go-to-market for HelperAI, an AI agent platform: 12,400 beta sign-ups in 3 weeks.
+- [ASUS × Gartner — B2B demand generation](https://leeiwen.org/gartner/): ASUS × Gartner B2B demand generation: four whitepaper waves across 27 countries reached 127% of the lead goal for SMB and enterprise hardware buyers. By Elaine Lee.
+- [ASUS × Intel × Google — partner webinar](https://leeiwen.org/webinar/): ASUS × Intel × Google partner webinar on cloud computing and the Eduverse: about 2,000 registrations across EMEA and APAC. A B2B tech partner marketing case study by Elaine Lee.
+- [ASUS Business Blog — content strategy](https://leeiwen.org/content/): ASUS Business Blog content strategy: 60+ articles for SMB, enterprise, education and healthcare tech buyers, built with WE Communications. By Elaine Lee.
+- [ASUS ExpertBook B9 — hardware launch with creators](https://leeiwen.org/kol/): ASUS ExpertBook B9 hardware launch: 8 tech creators in 4 countries drove 2,700+ likes and reactions across 17 posts. A B2B laptop go-to-market case study by Elaine Lee.
+
+## Profiles
+
+- [Résumé (PDF)](https://leeiwen.org/Elaine_Lee_Resume.pdf)
+- [LinkedIn](https://www.linkedin.com/in/i-wen-lee/)
+- [GitHub](https://github.com/liwelaine)
+- Email: liwelaine@gmail.com
